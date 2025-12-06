@@ -1,0 +1,150 @@
+/* assets/css/enroll.css for admin_assign_subject */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f1f3f6;
+    color: #333;
+}
+
+/* Main container */
+.admin-assign-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Page header */
+.admin-assign-container h1 {
+    color: #2b3674;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Add button */
+.admin-assign-container .add-btn {
+    background-color: #2b3674;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    float: right;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.admin-assign-container .add-btn:hover {
+    background-color: #404aa8;
+}
+
+/* Table styling */
+.admin-assign-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.admin-assign-container th,
+.admin-assign-container td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-assign-container th {
+    background-color: #f4f5f8;
+    color: #2b3674;
+    font-weight: 600;
+}
+
+.admin-assign-container tr:hover {
+    background-color: #f0f4ff;
+}
+
+/* Action buttons inside table */
+.admin-assign-container .btn-edit,
+.admin-assign-container .btn-delete {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.admin-assign-container .btn-edit {
+    background-color: #38a169;
+    color: #fff;
+}
+
+.admin-assign-container .btn-edit:hover {
+    background-color: #2f855a;
+}
+
+.admin-assign-container .btn-delete {
+    background-color: #e53e3e;
+    color: #fff;
+}
+
+.admin-assign-container .btn-delete:hover {
+    background-color: #c53030;
+}
+
+/* Alerts */
+.alert {
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.alert-error {
+    background-color: #e74c3c;
+}
+
+.alert-success {
+    background-color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-assign-container {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .admin-assign-container table,
+    .admin-assign-container th,
+    .admin-assign-container td {
+        font-size: 12px;
+    }
+
+    .admin-assign-container .add-btn {
+        width: 100%;
+        margin-bottom: 15px;
+        float: none;
+    }
+}
+
+        body { font-family: sans-serif; padding: 20px; }
+        form { max-width: 500px; margin: 20px 0; padding: 20px; border: 1px solid #ddd; }
+        select, button { width: 100%; padding: 10px; margin-bottom: 15px; }
+        label { font-weight: bold; display: block; margin-bottom: 5px; }
+        .msg { padding: 10px; background: #e0ffd4; border: 1px solid #ccc; margin-bottom: 15px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+/* End of admin_assign.css */

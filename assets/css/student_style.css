@@ -1,0 +1,47 @@
+:root{
+  --bg: linear-gradient(180deg,#071032,#041826);
+  --card: rgba(255,255,255,0.03);
+  --muted: #bcd3e6;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+*{box-sizing:border-box}
+body{ margin:0; min-height:100vh; background:var(--bg); color:#e6eef6; }
+
+/* sidebar */
+.student-side{
+  width:240px; position:fixed; left:0; top:0; bottom:0; background:rgba(255,255,255,0.03); padding:20px;
+  border-right:1px solid rgba(255,255,255,0.04);
+}
+.student-side .brand{ font-size:18px; font-weight:700; text-align:center; margin-bottom:18px; }
+.student-side nav a{ display:block; padding:10px; color:var(--muted); text-decoration:none; border-radius:8px; margin-bottom:6px;}
+.student-side nav a:hover{ background: linear-gradient(90deg,#7c3aed,#06b6d4); color:#fff; }
+
+/* main */
+.student-main{ margin-left:260px; padding:28px; }
+.header{ display:flex; justify-content:space-between; align-items:center; }
+
+/* cards */
+.cards{ display:flex; gap:18px; margin-top:14px; }
+.card{ background:var(--card); padding:18px; border-radius:12px; flex:1; box-shadow: 0 8px 30px rgba(2,6,23,0.6); }
+
+/* panel / forms */
+.panel{ background: rgba(255,255,255,0.02); padding:16px; border-radius:10px; margin-top:18px; }
+.panel label{ display:block; margin-bottom:10px; color:var(--muted); }
+.panel input, .panel textarea, .panel select{ width:100%; padding:10px; border-radius:8px; background: rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.04); color:#eaf6ff; }
+
+/* table */
+.table{ width:100%; border-collapse:collapse; margin-top:12px; background: rgba(255,255,255,0.02); border-radius:8px; overflow:hidden; }
+.table th, .table td{ padding:10px; border-bottom:1px solid rgba(255,255,255,0.04); color:#dfeefe; }
+.table th{ background: rgba(255,255,255,0.03); }
+
+/* buttons & misc */
+.btn{ padding:10px 14px; border-radius:8px; background: linear-gradient(90deg,#7c3aed,#06b6d4); color:#fff; border:none; cursor:pointer; }
+.btn.small{ padding:6px 8px; font-size:13px; }
+.note{ padding:10px; background: rgba(5,150,105,0.12); border-radius:8px; margin-top:10px; color:#bff2d6; }
+.warning{ padding:10px; background: rgba(255,99,71,0.12); border-radius:8px; margin-top:10px; color:#ffd7cf; }
+.alert{ color:#ffd7cf; font-weight:600; }
+@media (max-width:900px){ .student-side{ display:none; } .student-main{ margin-left:0; padding:16px; } .cards{ flex-direction:column; } }
+
+ .danger{
+  background:linear-gradient(90deg,#ff5f6d,#ff9472) !important;
+ }
